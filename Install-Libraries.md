@@ -3,10 +3,9 @@ In order to install the code the following libraries should be installed :
 + `libeigen3-dev >= 3.2.2-3`
 + `swig >= 3.0.8`
 
-In order to install them simply type in your linux terminal the following command (you will be asked to enter your password):
+In order to install them simply type in your Linux terminal the following command (you will be asked to enter your password):
 ```console
 user@computer:~$ sudo apt install libcgal-dev libeigen3-dev swig
-[sudo] password for user: 
 ```
 
-You have successfully install all the toolbox's dependencies :+1:  you can now [install it](link) !
+You have successfully installed all the toolbox's dependencies :+1:  you can now [install the toolbox](link) !
