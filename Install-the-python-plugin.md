@@ -8,7 +8,7 @@ Once your done you can install the python package and its prerequisites with the
 pip install git+https://github.com/lebrat/3forthOptimalTransport
 ```
 
-Congratulations you start using the toolbox by launching this [this Notebook](https://github.com/lebrat/3forthOptimalTransport/blob/master/3forthTour.ipynb).
+Congratulations :tada: you start using the toolbox by launching this [this Notebook](https://github.com/lebrat/3forthOptimalTransport/blob/master/3forthTour.ipynb) with the following commad :
 
 ```console
 user@computer:3forthOptimalTransport$ jupyter-notebook 3forthTour.ipynb
